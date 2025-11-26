@@ -1,0 +1,380 @@
+   0.075788774s  INFO prepare_target{force=false package_id=rust-image-processor v0.1.0 (/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor) target="rust_image_processor"}: cargo::core::compiler::fingerprint: fingerprint error for rust-image-processor v0.1.0 (/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rust_image_processor", ["cdylib"], "/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/src/lib.rs", Edition2021) }
+   0.075850333s  INFO prepare_target{force=false package_id=rust-image-processor v0.1.0 (/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor) target="rust_image_processor"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/rust-image-processor-4df9af54947f9702/lib-rust_image_processor`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: __libc_start_main
+  16: <unknown>
+   0.076950183s  INFO prepare_target{force=false package_id=console_error_panic_hook v0.1.7 target="console_error_panic_hook"}: cargo::core::compiler::fingerprint: fingerprint error for console_error_panic_hook v0.1.7/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("console_error_panic_hook", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/console_error_panic_hook-0.1.7/src/lib.rs", Edition2015) }
+   0.076971277s  INFO prepare_target{force=false package_id=console_error_panic_hook v0.1.7 target="console_error_panic_hook"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/console_error_panic_hook-867622ba9a2ba767/lib-console_error_panic_hook`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: __libc_start_main
+  17: <unknown>
+   0.077194872s  INFO prepare_target{force=false package_id=wasm-bindgen v0.2.105 target="wasm_bindgen"}: cargo::core::compiler::fingerprint: fingerprint error for wasm-bindgen v0.2.105/Check { test: false }/TargetInner { tested: false, ..: lib_target("wasm_bindgen", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-0.2.105/src/lib.rs", Edition2021) }
+   0.077209055s  INFO prepare_target{force=false package_id=wasm-bindgen v0.2.105 target="wasm_bindgen"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/wasm-bindgen-4bb0ae2b409f87ad/lib-wasm_bindgen`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: __libc_start_main
+  18: <unknown>
+   0.078434835s  INFO prepare_target{force=false package_id=image v0.25.9 target="image"}: cargo::core::compiler::fingerprint: fingerprint error for image v0.25.9/Check { test: false }/TargetInner { ..: lib_target("image", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/image-0.25.9/src/lib.rs", Edition2021) }
+   0.078452338s  INFO prepare_target{force=false package_id=image v0.25.9 target="image"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/image-c50852d04ee490a6/lib-image`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: __libc_start_main
+  17: <unknown>
+   0.078833892s  INFO prepare_target{force=false package_id=image-webp v0.2.4 target="image_webp"}: cargo::core::compiler::fingerprint: fingerprint error for image-webp v0.2.4/Check { test: false }/TargetInner { ..: lib_target("image_webp", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/image-webp-0.2.4/src/lib.rs", Edition2021) }
+   0.078849234s  INFO prepare_target{force=false package_id=image-webp v0.2.4 target="image_webp"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/image-webp-1159006b1f11914e/lib-image_webp`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: __libc_start_main
+  18: <unknown>
+   0.079037279s  INFO prepare_target{force=false package_id=moxcms v0.7.9 target="moxcms"}: cargo::core::compiler::fingerprint: fingerprint error for moxcms v0.7.9/Check { test: false }/TargetInner { ..: lib_target("moxcms", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/moxcms-0.7.9/src/lib.rs", Edition2024) }
+   0.079056930s  INFO prepare_target{force=false package_id=moxcms v0.7.9 target="moxcms"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/moxcms-850332319098c1df/lib-moxcms`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: __libc_start_main
+  18: <unknown>
+   0.079263665s  INFO prepare_target{force=false package_id=num-traits v0.2.19 target="num_traits"}: cargo::core::compiler::fingerprint: fingerprint error for num-traits v0.2.19/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("num_traits", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/num-traits-0.2.19/src/lib.rs", Edition2021) }
+   0.079281039s  INFO prepare_target{force=false package_id=num-traits v0.2.19 target="num_traits"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/num-traits-3ebb24a896aa2c5b/lib-num_traits`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: __libc_start_main
+  19: <unknown>
+   0.079598505s  INFO prepare_target{force=false package_id=pxfm v0.1.25 target="pxfm"}: cargo::core::compiler::fingerprint: fingerprint error for pxfm v0.1.25/Check { test: false }/TargetInner { ..: lib_target("pxfm", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pxfm-0.1.25/src/lib.rs", Edition2024) }
+   0.079613809s  INFO prepare_target{force=false package_id=pxfm v0.1.25 target="pxfm"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/pxfm-84097440632d3956/lib-pxfm`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: __libc_start_main
+  19: <unknown>
+   0.079764310s  INFO prepare_target{force=false package_id=png v0.18.0 target="png"}: cargo::core::compiler::fingerprint: fingerprint error for png v0.18.0/Check { test: false }/TargetInner { ..: lib_target("png", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/png-0.18.0/src/lib.rs", Edition2021) }
+   0.079775052s  INFO prepare_target{force=false package_id=png v0.18.0 target="png"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/png-1569011fa880d7cf/lib-png`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: __libc_start_main
+  18: <unknown>
+   0.080258177s  INFO prepare_target{force=false package_id=fdeflate v0.3.7 target="fdeflate"}: cargo::core::compiler::fingerprint: fingerprint error for fdeflate v0.3.7/Check { test: false }/TargetInner { ..: lib_target("fdeflate", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/lib.rs", Edition2021) }
+   0.080274760s  INFO prepare_target{force=false package_id=fdeflate v0.3.7 target="fdeflate"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/fdeflate-effe5b563cbfbe3f/lib-fdeflate`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: __libc_start_main
+  19: <unknown>
+   0.080440146s  INFO prepare_target{force=false package_id=flate2 v1.1.5 target="flate2"}: cargo::core::compiler::fingerprint: fingerprint error for flate2 v1.1.5/Check { test: false }/TargetInner { ..: lib_target("flate2", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/flate2-1.1.5/src/lib.rs", Edition2018) }
+   0.080452931s  INFO prepare_target{force=false package_id=flate2 v1.1.5 target="flate2"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/flate2-1f6fff440b14e289/lib-flate2`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: __libc_start_main
+  19: <unknown>
+   0.080646686s  INFO prepare_target{force=false package_id=miniz_oxide v0.8.9 target="miniz_oxide"}: cargo::core::compiler::fingerprint: fingerprint error for miniz_oxide v0.8.9/Check { test: false }/TargetInner { ..: lib_target("miniz_oxide", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.8.9/src/lib.rs", Edition2021) }
+   0.080660201s  INFO prepare_target{force=false package_id=miniz_oxide v0.8.9 target="miniz_oxide"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/miniz_oxide-2127b360c85d3612/lib-miniz_oxide`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: __libc_start_main
+  20: <unknown>
+   0.080883080s  INFO prepare_target{force=false package_id=zune-jpeg v0.5.5 target="zune_jpeg"}: cargo::core::compiler::fingerprint: fingerprint error for zune-jpeg v0.5.5/Check { test: false }/TargetInner { ..: lib_target("zune_jpeg", ["lib"], "/home/batman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zune-jpeg-0.5.5/src/lib.rs", Edition2021) }
+   0.080896609s  INFO prepare_target{force=false package_id=zune-jpeg v0.5.5 target="zune_jpeg"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/zune-jpeg-d5c1614da052632b/lib-zune_jpeg`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: __libc_start_main
+  18: <unknown>
+   0.081110821s  INFO prepare_target{force=false package_id=rust-image-processor v0.1.0 (/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor) target="rust_image_processor"}: cargo::core::compiler::fingerprint: fingerprint error for rust-image-processor v0.1.0 (/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("rust_image_processor", ["cdylib"], "/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/src/lib.rs", Edition2021) }
+   0.081130946s  INFO prepare_target{force=false package_id=rust-image-processor v0.1.0 (/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor) target="rust_image_processor"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor/target/debug/.fingerprint/rust-image-processor-d43c314f5cd711ed/test-lib-rust_image_processor`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <unknown>
+   1: <unknown>
+   2: <unknown>
+   3: <unknown>
+   4: <unknown>
+   5: <unknown>
+   6: <unknown>
+   7: <unknown>
+   8: <unknown>
+   9: <unknown>
+  10: <unknown>
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: __libc_start_main
+  16: <unknown>
+    Checking miniz_oxide v0.8.9
+    Checking fdeflate v0.3.7
+    Checking zune-jpeg v0.5.5
+    Checking image-webp v0.2.4
+    Checking num-traits v0.2.19
+    Checking wasm-bindgen v0.2.105
+    Checking flate2 v1.1.5
+    Checking png v0.18.0
+    Checking console_error_panic_hook v0.1.7
+    Checking pxfm v0.1.25
+    Checking moxcms v0.7.9
+    Checking image v0.25.9
+    Checking rust-image-processor v0.1.0 (/home/batman/Documents/rust/vue-rust-image-compressor/rust-image-processor)
+error: could not compile `rust-image-processor` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `rust-image-processor` (lib test) due to 2 previous errors
