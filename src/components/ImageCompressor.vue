@@ -1,15 +1,8 @@
 <template>
   <div class="bg-white rounded-xl shadow-md p-6 border border-slate-200">
     <div
-      class="border-2 border-dashed border-slate-300 rounded-xl p-6 text-center cursor-pointer hover:border-blue-500 transition"
-    >
-      <input
-        type="file"
-        accept="image/*"
-        class="hidden"
-        ref="fileInput"
-        @change="onFileChange"
-      />
+      class="border-2 border-dashed border-slate-300 rounded-xl p-6 text-center cursor-pointer hover:border-blue-500 transition">
+      <input type="file" accept="image/*" class="hidden" ref="fileInput" @change="onFileChange" />
       <div @click="triggerFileInput">
         <p class="font-semibold mb-1">Choose an image to compress</p>
         <p class="text-xs text-slate-500">
@@ -17,6 +10,12 @@
         </p>
       </div>
     </div>
+    <select v-model="format" class="mt-2 border rounded p-2">
+      <option value="jpeg">JPEG</option>
+      <option value="png">PNG</option>
+      <!-- <option value="webp">WebP</option> -->
+    </select>
+
 
     <div v-if="loading" class="mt-4 text-sm text-slate-600">
       Compressing image...
@@ -42,11 +41,8 @@
         </span>
       </div>
 
-      <button
-        v-if="compressedBlob"
-        @click="downloadCompressed"
-        class="mt-4 inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-semibold bg-blue-600 text-white hover:bg-blue-700"
-      >
+      <button v-if="compressedBlob" @click="downloadCompressed"
+        class="mt-4 inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-semibold bg-blue-600 text-white hover:bg-blue-700">
         Download Compressed Image
       </button>
     </div>
@@ -57,6 +53,8 @@
 import { ref } from 'vue';
 import { initWasm, compressFile } from '../wasm';
 import { formatSize } from '../utils/fileUtils';
+
+const format = ref<'jpeg' | 'png'>('jpeg');
 
 const fileInput = ref<HTMLInputElement | null>(null);
 const loading = ref(false);
@@ -84,7 +82,7 @@ async function onFileChange(event: Event) {
 
   try {
     await initWasm();
-    const result = await compressFile(file, 75);
+    const result = await compressFile(file, 75, format.value);
     stats.value = {
       originalSize: result.originalSize,
       compressedSize: result.compressedSize,

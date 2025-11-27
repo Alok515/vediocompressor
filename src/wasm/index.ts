@@ -1,6 +1,3 @@
-// WASM loader for the Rust image processor.
-// After building the Rust crate with `wasm-pack build --target web`,
-// its JS bindings will live in `../rust-image-processor/pkg`.
 import init, { compress_image, compression_stats } from '../../rust-image-processor/pkg';
 
 let initialized: Promise<void> | null = null;
@@ -12,9 +9,13 @@ export function initWasm() {
   return initialized;
 }
 
-export async function compressFile(file: File, quality: number) {
+export async function compressFile(
+  file: File,
+  quality: number,
+  format: 'jpeg' | 'png'
+) {
   const inputBuffer = new Uint8Array(await file.arrayBuffer());
-  const compressedBuffer = compress_image(inputBuffer, quality);
+  const compressedBuffer = compress_image(inputBuffer, quality, format);
 
   const reductionPercent = compression_stats(
     inputBuffer.byteLength,
@@ -25,6 +26,6 @@ export async function compressFile(file: File, quality: number) {
     originalSize: inputBuffer.byteLength,
     compressedSize: compressedBuffer.length,
     reductionPercent,
-    blob: new Blob([compressedBuffer], { type: 'image/jpeg' }),
+    blob: new Blob([new Uint8Array(compressedBuffer)], { type: `image/${format}` }),
   };
 }
